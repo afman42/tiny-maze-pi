@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/afman42/tiny-maze-pi/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
 [![reward](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/afman42/tiny-maze-pi/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
 
-A golfed Python maze solver (549 bytes): frontier-set BFS over the rows joined into one '#'-padded string, reading MAKEFUN_INPUT_DIR/*.in and writing MAKEFUN_OUTPUT_DIR/*.out.
+A golfed Python maze solver (545 bytes): frontier-set BFS over the rows joined into one '#'-padded string, reading MAKEFUN_INPUT_DIR/*.in and writing MAKEFUN_OUTPUT_DIR/*.out.
 
 ## Run it
 
